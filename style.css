@@ -1,0 +1,215 @@
+header {
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.px {
+  color: #DE2E54;
+}
+
+a {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+}
+
+
+.A {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.qoshilish {
+  width: 189;
+  height: 47;
+  opacity: 1;
+  border-radius: 8px;
+  border-width: 2px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  color: #DE2E54;
+  border: 2px solid #DE2E54;
+}
+
+
+.bg {
+  background-image: url("./IMG/image\ 4\ \(1\).svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.XX {
+  width: 189;
+  height: 47;
+  opacity: 1;
+  border-radius: 8px;
+  border-width: 2px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  background-color: #DE2E54;
+
+}
+
+.X {
+  width: 500px;
+  height: 178.20468139648438px;
+  top: 235.8px;
+  left: 170px;
+  opacity: 1;
+  border-radius: 8px;
+  color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 48.91px;
+  padding: 137px 0 217px 170px;
+}
+
+.df {
+  display: flex;
+  gap: 199px;
+}
+
+.Iz {
+  text-align: center;
+  padding: 65px;
+}
+
+.hijoma {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 64px;
+  padding: 30px 288px;
+}
+
+.Manual-terapiya {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 80px;
+  padding: 80px 288px;
+}
+
+.aqua {
+  background-color: #0EB4C1;
+
+}
+
+.h1 {
+  text-align: center;
+  font-size: 50px;
+  padding: 64px;
+}
+
+iframe {
+  width: 513px;
+  height: 331px;
+  border-radius: 10px;
+}
+
+.loc {
+  padding: 60px;  
+}
+
+.cl {
+  width: 550px;
+  height: 331px;
+  border-radius: 10px;
+  background-color: white;
+  gap: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+input {
+  width: 420px;
+  height: 39.11px;
+  padding: 13.97px;
+}
+
+.df-2 {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.button {
+  width: 420px;
+  height: 39.11px;
+  padding: 13.97px;
+  color: white;
+  background-color: #38CC8B;
+  border: none;
+}
+
+footer {
+  background-color: #222222;
+}
+
+
+.b {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px;
+}
+
+.b div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.qora {
+  color: black;
+}
+
+.kich {
+  width: 185px;
+  height: 49.93564987182617px;
+}
+
+.kichr {
+  width: 49.93564987182617px;
+  height: 49.93564987182617px;
+}
+.manual-terapiya{
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 64px;
+  width: 100%;
+  padding: 30px 200px;
+  margin-bottom: 80 px;
+}
+.manual-terapiya p{
+  width: 100%;
+} 
